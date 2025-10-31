@@ -1,0 +1,273 @@
+/* ---------------------- */
+/* GLOBAL RESET & BASE */
+/* ---------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------------------- */
+/* NAVIGATION */
+/* ---------------------- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: linear-gradient(90deg, #002b5c, #004aad);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav .logo {
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: #ffcc00;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after {
+  width: 100%;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+/* ---------------------- */
+/* HERO SECTION */
+/* ---------------------- */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('https://cdn.pixabay.com/photo/2016/03/09/09/22/laptop-1245981_1280.jpg') center/cover no-repeat;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  max-width: 650px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #f0f0f0;
+}
+
+.btn {
+  background: #ffcc00;
+  padding: 14px 30px;
+  border-radius: 10px;
+  color: #002b5c;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+  background: #ffdd33;
+  transform: translateY(-3px);
+}
+
+/* ---------------------- */
+/* LESSONS CONTENT */
+/* ---------------------- */
+.content {
+  padding: 60px 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.lesson {
+  margin-bottom: 45px;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lesson:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.lesson h2 {
+  color: #002b5c;
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+}
+
+.lesson p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.lesson img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* ---------------------- */
+/* FORM SECTION */
+/* ---------------------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 550px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+form input,
+form textarea {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #004aad;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0, 74, 173, 0.3);
+}
+
+form button {
+  background: linear-gradient(90deg, #002b5c, #004aad);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  background: #003b85;
+  transform: translateY(-2px);
+}
+
+/* ---------------------- */
+/* FOOTER */
+/* ---------------------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #002b5c;
+  color: white;
+  font-size: 0.95rem;
+  margin-top: 60px;
+  box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ---------------------- */
+/* RESPONSIVE DESIGN */
+/* ---------------------- */
+@media (max-width: 900px) {
+  nav {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .hero-content {
+    width: 95%;
+    padding: 35px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .content {
+    padding: 40px 20px;
+  }
+
+  form {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  nav .logo {
+    font-size: 1.3rem;
+  }
+
+  .btn {
+    padding: 12px 24px;
+    font-size: 0.95rem;
+  }
+
+  .lesson h2 {
+    font-size: 1.3rem;
+  }
+}
